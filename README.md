@@ -1,8 +1,8 @@
 👋🏾 Hi, I’m @smithdesigner
 
-💻 I’m a Computer Science graduate student interested in backend and systems-oriented software engineering, with a focus on performance and reliability.
+💻 I’m a recent Computer Science graduate student interested in backend and systems-oriented software engineering, with a focus on performance and reliability.
 
-📚 I’m currently pursuing my Master’s in Computer Science at DePaul University where my coursework focuses on Theoretical Computer Science, Applied Algorithms, and Distributed Systems.
+📚 I recently completed my Master’s in Computer Science at DePaul University where my coursework focused in Theoretical Computer Science, Applied Algorithms, and Distributed Systems.
 
 ⚙️ I’m especially excited about operating systems, low-level mechanics, concurrency, and building highly optimized, resource-constrained distributed systems.
 
